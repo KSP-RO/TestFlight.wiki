@@ -207,7 +207,17 @@ When called through the Reflection Interface, an additional first parameter of P
 
 Returns a List of Strings indicating all the named failures available to be triggered on the part.
 
+        void EnableFailure(String failureModuleName);
+        void DisableFailure(String failureModuleName);
+
+**Accessible to Reflection Interface:** Yes
+
+When called through the Reflection Interface, an additional first parameter of Part is required.
+
+Enables or Disables the specified failure module.  A disabled failure will not get triggered by the core.
+
         double GetOperatingTime();
+
 **Accessible to Reflection Interface:** Yes
 
 When called through the Reflection Interface, an additional first parameter of Part is required.
