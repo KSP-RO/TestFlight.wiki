@@ -44,9 +44,9 @@ The downside is it is confusing to most people, the code is ugly, and there are 
 Hybrid Mechanism
 ----------------
 
-I present a third option which is essentially the best of both worlds, but I Want to caveat it as thus: *This works for me in my tests, but I have some indication it might not always work*.
+I present a third option which is essentially the best of both worlds, but I want to caveat it as thus: *This works for me in my tests, but I have some indication it might not always work*.
 
-That said, the hybrid approach is to Reference `TestFlightAPI.dll` just like you would in the first method, but use Reflection to determine if TestFlight is installed and usable before actually calling any methods using that hard reference.  In my tests this allowed the addon to work properly both with and without TestFlight installed in KSP.
+That said, the hybrid approach is to Reference `TestFlightAPI.dll` just like you would in the first method, but use Reflection to determine if TestFlight is installed and usable before actually calling any methods using that hard reference.  In my tests this allowed the add-on to work properly both with and without TestFlight installed in KSP, and provided the simplicity of direct method calls, without the hard dependency on TestFlight.  In my humble opinion, try this first and if it works for you then it really is the best of both worlds.
 
 Further Reading
 ---------------
