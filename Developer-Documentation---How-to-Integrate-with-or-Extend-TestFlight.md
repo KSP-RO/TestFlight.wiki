@@ -50,7 +50,8 @@ That said, the hybrid approach is to Reference `TestFlightAPI.dll` just like you
 
 Further Reading
 ---------------
-The API/Interface Documentation
-Example Failure Module for TestFlight
-Example Reflection Usage
-Example Hybrid Usage
+
+* [TestFlight API Reference Documentation](https://github.com/jwvanderbeck/TestFlight/wiki/TestFlight-API-Reference-Documentation)
+* Example Failure Module for TestFlight
+* Example Reflection Usage
+* Example Hybrid Usage
