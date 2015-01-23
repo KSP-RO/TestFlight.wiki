@@ -233,3 +233,13 @@ When called through the Reflection Interface, an additional first parameter of P
 Forces the part's failure to be *instantly* repaired, even if the repair requirements are not met.  However under some conditions this may not be possible, so the return value should still be checked.
 
 Returns number of seconds until repair is complete, 0 if repair is instantly completed, or -1 if repair failed.
+
+        double AttemptRepair();
+
+**Accessible to Reflection Interface:** Yes
+
+When called through the Reflection Interface, an additional first parameter of Part is required.
+
+Attempt to repair the Part's current failure.  The repair conditions must be met before repair will be attempted.
+
+Returns number of seconds until repair is complete, 0 if repair is instantly completed, or -1 if repair failed.
