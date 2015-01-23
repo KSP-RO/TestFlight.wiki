@@ -223,3 +223,13 @@ Enables or Disables the specified failure module.  A disabled failure will not g
 When called through the Reflection Interface, an additional first parameter of Part is required.
 
 Returns the total operating time of the part.
+
+        double ForceRepair();
+
+**Accessible to Reflection Interface:** Yes
+
+When called through the Reflection Interface, an additional first parameter of Part is required.
+
+Forces the part's failure to be *instantly* repaired, even if the repair requirements are not met.  However under some conditions this may not be possible, so the return value should still be checked.
+
+Returns number of seconds until repair is complete, 0 if repair is instantly completed, or -1 if repair failed.
