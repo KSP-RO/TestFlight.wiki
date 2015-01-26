@@ -29,11 +29,6 @@ ITestFlightFailure
 
 This Interface is the one that will most commonly be used by modules looking to extend the system.  Implement this Interface on a PartModule to provide a distinct method of failure for the part, for example making it explode, or causing a resource leak.  Each Failure module attached to a part adds that module's failure as a possible failure option to the part, and there can be any number of Failure modules on a part.
 
-ITestFlightFailureTrigger
--------------------------
-
-This is a special Interface that combines some of the functionality of ITestFlightReliability and ITestFlightFailure.  The purpose of a FailureTrigger module is to allow for more realistic and complex simulation of real world failures.  A FailureTrigger module concerns itself with monitoring only a small subset of conditions that can in turn lead to a *single* failure.  For example, suppose you want to make it so that any time a liquid engine is first ignited, there is a chance of a flameout.  This can not be modeled with the basic system, since it deals with failure in a generic, and random sense.
-
 Important Concepts
 ------------------
 
@@ -163,6 +158,21 @@ Returns the current amount of flight data on the given part for either the curre
 When called through the Reflection Interface, an additional first parameter of Part is required.
 
 Returns the current amount of flight time on the given part for either the current or given scope.
+
+        double SetDataRateLimit(double limit);
+        double SetDataCap(double cap);
+
+**Accessible to Reflection Interface:** Yes
+
+When called through the Reflection Interface, an additional first parameter of Part is required.
+
+Used to limit the amount of data that can be accumulated on a part.  This can be used by mods like KCT to limit data gained in simulations, or it might be used by a mod to restrict data flow based on technology, or even something like RemoteTech to restrict data flow based on antennas.
+
+`SetDataRate` will set a multiplier that restricts at what rate the Flight Data is recorded.  A value of 1.0 is normal, a value of 0.5 would mean that only 50% of the data would be recorded.
+
+`SetDataCap` will enforce a hard cap on the **total** amount of data recorded by a part, while this does not persist from session to session, it does take into account previously recorded data.  Default on this is `double.maxValue`
+
+Both methods will return the previous setting, making it easy to store the current setting, change it, then change it back when done.
 
         double ModifyFlightData(double modifier);
         double ModifyFlightTime(double modifier);
