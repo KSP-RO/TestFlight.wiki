@@ -15,5 +15,5 @@ FlightDataRecorder is responsible for adding flight data to a part.  Typically e
 
 Derived Modules
 ---------------
-FlightDataRecorder_Resources
-FlightDataRecorder_Engine
+FlightDataRecorder_Resources    
+FlightDataRecorder_Engine    
