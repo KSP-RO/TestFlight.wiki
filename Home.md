@@ -18,3 +18,5 @@ If I could sum it up in a picture it would be this one which tracked flights fro
 ![US Flight Tests](http://upload.wikimedia.org/wikipedia/commons/6/67/USAF_ICBM_and_NASA_Launch_Vehicle_Flight_Test_Successes_and_Failures_%28highlighted%29.png)
 
 All those red marks on the left side are failed launches.  The rest are successes.  This is the gameplay TestFlight will give you.  Early launches **will** fail, but they will get better as you launch the same hardware multiple times.  
+
+[Quick Start](https://github.com/jwvanderbeck/TestFlight/wiki/Quick-Start)
