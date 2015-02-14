@@ -1,3 +1,5 @@
+**NOTE**: The system describe din this document is not yet available in a released version of TestFlight, so while you can read up on it, do not implement it at this time.  This page will be updated when it is available.
+
 TestFlight works by tracking individual parts, and as such it has to have a way to tell each part from another.  In stock KSP this is easy, because every part has a unique name, and the configuration of the part does not change during runtime.  A Mainsail is the same no matter what, so is Jumbo 32 fuel tank.
 
 However many awesome mods such as RealFuels and Procedural Parts introduce the concept of parts that **do** change configuration during runtime.  Is a Procedural Parts fuel tank 1m long? 5m? What is its diameter?  It changes.  Treating every sized procedural tank as one part is bad, and doesn't allow for things such as larger tanks being less reliable if the mod author so desires.  One of TestFlight's core concepts is a high level of configuration ability.
