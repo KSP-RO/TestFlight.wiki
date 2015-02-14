@@ -1,4 +1,8 @@
-**NOTE**: The system describe din this document is not yet available in a released version of TestFlight, so while you can read up on it, do not implement it at this time.  This page will be updated when it is available.
+**NOTE**: The system described in this document is not yet available in a released version of TestFlight, so while you can read up on it, do not implement it at this time.  This page will be updated when it is available.
+
+
+***
+
 
 TestFlight works by tracking individual parts, and as such it has to have a way to tell each part from another.  In stock KSP this is easy, because every part has a unique name, and the configuration of the part does not change during runtime.  A Mainsail is the same no matter what, so is Jumbo 32 fuel tank.
 
