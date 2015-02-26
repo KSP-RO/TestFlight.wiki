@@ -1,9 +1,3 @@
-**NOTE**: The system described in this document is not yet available in a released version of TestFlight, so while you can read up on it, do not implement it at this time.  This page will be updated when it is available.
-
-
-***
-
-
 TestFlight works by tracking individual parts, and as such it has to have a way to tell each part from another.  In stock KSP this is easy, because every part has a unique name, and the configuration of the part does not change during runtime.  A Mainsail is the same no matter what, so is Jumbo 32 fuel tank.
 
 However many awesome mods such as RealFuels and Procedural Parts introduce the concept of parts that **do** change configuration during runtime.  Is a Procedural Parts fuel tank 1m long? 5m? What is its diameter?  It changes.  Treating every sized procedural tank as one part is bad, and doesn't allow for things such as larger tanks being less reliable if the mod author so desires.  One of TestFlight's core concepts is a high level of configuration ability.
@@ -14,7 +8,7 @@ Interops
 --------
 TestFlight is introducing an Interoperability system called Interop.  This is a generic mod agnostic interface that allows any mod that implements dynamic parts to essentially tell TestFlight what those dynamic properties are and what their current values are.  
 
-On extremely simple reflection interface, designed to be as easy to use by the mod authors as possible, removes the need for mod specific code inside of TestFlight while still allowing TestFlight to respond to and work with dynamic part properties.
+An extremely simple reflection interface, designed to be as easy to use by the mod authors as possible, removes the need for mod specific code inside of TestFlight while still allowing TestFlight to respond to and work with dynamic part properties.
 
 Interop Values
 --------------
@@ -24,68 +18,26 @@ Each interop value is identified by a `name` which the mod itself chooses.  Thre
 
 1. Names must be unique across all mods.
 2. Names should be short, and easily referenced by users in .cfg files
-3. Names should always be in all lowercase.
 
 To facilitate point #1 I encourage any mod author that implements Interops to let me know what interop value names they use, so that I can add them to the Wiki page that lists them all for reference.
 
 Interop Interface
 -----------------
-The Interop Interface has been written specifically to be extremely easy to use.  It makes use of simple static methods than can be called through reflection in one line of code once your connection to the interface is already set up.
+The Interop Interface has been written specifically to be extremely easy to use.  It makes use of simple static methods than can be called through reflection in one line of code.  The only other requirement is simply verifying the existence of TestFlight first.  Optionally, though recommended, you can wrap the call in a try/catch block for safety.
 
 In addition to the interop value `name` a mod also passes in a string that identifies itself as the owner of that interop value.  This is to prevent accidental collision by multiple mods that inadvertently try to use the same name.  I recommend simply using the name of your mod, or the PartModule as your identifying name.
 
 There are three simple methods in the interface.  You can add a new value, or update an existing one.  You can remove a value.  And you can clear all values belonging to your mod.
 
-Setting up the Interface Connection
+Checking if TestFlight is installed
 -----------------------------------
-While the individual calls to the Interop Interface are one line methods, there is some initial setup to be done first.
-
-There are essentially three steps to setting up and attaching to the TestFlight Reflection Interface.
-1. Verify that TestFlight is actually installed and available in KSP
-2. Start a co-routine to attach to the TestFlight interface once it is ready to be used
-3. Verify TestFlight is attached and running on your part
-
-Generally these three things need only be done once per scene, so can easily be kicked off in your Start() method.
-
-**Checking if TestFlight is installed**
+Before using the Interop interface it is best to check to see if TestFlight is even installed.  You can simply cache this value.
 
     Type tfInterface = null;
-    bool isReady = false;
-    bool tfAvailable = false;
-    try
-    {
-        tfInterface = Type.GetType("TestFlightCore.TestFlightInterface, TestFlightCore");
-        if ((bool)tfInterface.InvokeMember("TestFlightInstalled", BindingFlags.InvokeMethod | BindingFlags.Public | BindingFlags.Static, null, null, null))
-        {
-            Debug.Log("TFReflectionInterfaceExample: Starting coroutine to wait until TestFlight is ready");
-            StartCoroutine("ConnectToTestFlight");
-        }
-    }
-    catch
-    {
-        Debug.Log("TFReflectionInterfaceExample: Failed to find Interface");
-    }
+    if (tfInterface == null)
+        tfInterface = Type.GetType("TestFlightCore.TestFlightInterface, TestFlightCore", false);
 
-**Attaching to TestFlight**
-
-
-    IEnumerator ConnectToTestFlight()
-    {
-        while (!(bool)tfInterface.InvokeMember("TestFlightReady", BindingFlags.InvokeMethod | BindingFlags.Public | BindingFlags.Static, null, null, null))
-            yield return null;
-
-        Debug.Log("TFReflectionInterfaceExample: TestFlight is ready");
-        Startup();
-    }
-
-**Verifying TestFlight is available on your part**
-    void Startup()
-    {
-        Debug.Log("TFReflectionInterfaceExample: Startup");
-        tfAvailableOnPart = (bool)tfInterface.InvokeMember("TestFlightAvailable", BindingFlags.InvokeMethod | BindingFlags.Public | BindingFlags.Static, null, null, new System.Object[] { part });
-        isReady = true;
-    }
-
+Simply cache the tfInterface variable, and if its not null you can use it to call the Interop system.
 AddInteropValue
 ---------------
 `public static bool AddInteropValue(Part part, string name, string value, string owner)`
