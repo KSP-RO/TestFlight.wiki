@@ -14,8 +14,8 @@ If you are writing your own configs, or tweaking existing ones, for TestFlight t
     * TestFlightFailure_ResourceLeak
     * TestFlightFailure_ShutdownEngine
 
-TestFlight JSON Configuration system
+TestFlight YAML Configuration system
 ------------------------------------
-If you want to write configs to submit directly to the TestFlight project, for distribution as part of TestFlight, then you need to write the configs in our JSON Configuration System which then gets compiled to ModuleManager configs automatically upon release.
+If you want to write configs to submit directly to the TestFlight project, for distribution as part of TestFlight, then you need to write the configs in our YAML Configuration System which then gets compiled to ModuleManager configs automatically upon release.
 
-Dcoumentation on this system will be coming a bit later.
+See the documentation on that [here](https://github.com/jwvanderbeck/TestFlight/wiki/YAML-Configuration-Syntax).
