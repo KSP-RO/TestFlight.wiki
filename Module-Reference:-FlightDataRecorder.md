@@ -26,7 +26,22 @@ Derived Modules
 
 **FlightDataRecorder_HeatShield** //for ModuleAblator, records when temp above ablation temp
 
+**FlightDataRecorder_Intake** //for ModuleResourceIntake, records when air going into intake
+
+**FlightDataRecorder_Lights** //for ModuleLight, records when light on
+
+**FlightDataRecorder_RCS** //for ModuleRCS, records when rcs is thrusting
+
+**FlightDataRecorder_ReactionWheel** //ModuleReactionWheel, recording when wheel is giving force
+
+**FlightDataRecorder_Science** //ModuleScienceExperiment, currently is a simple "always on" recorder identical to the basic FlightDataRecorder, in future may be changed to include activity checks
+
+**FlightDataRecorder_Solar** //ModuleDeployableSolarPanel, records when panels deployed + making power
+
+**FlightDataRecorder_Wheels** //ModuleWheel, records when wheel is driving (why is this not a reaction wheel in space?)
 
 Mod Specific Modules
 --------------------
-**FlightDataRecorder_FARCtrlSrf** //for FARControllableSurface, records data when pitch/yaw/roll not zeroed
+**FlightDataRecorder_FARCtrlSrf** //FAR FARControllableSurface, records data when pitch/yaw/roll not zeroed
+
+**FlightDataRecorder_RT** //RemoteTech ModuleRTAntenna, recors when antenna is active+powered
