@@ -15,7 +15,7 @@ Derived Modules
 ---------------
 **TestFlightFailure_Explode** Generic failure for any part, goes boom
 
-**TestFlightFailure_IgnitionFail** For engines, when turning on, chance to turn off
+**TestFlightFailure_IgnitionFail** When turning engines on, chance to turn off
 - restoreIgnitionCharge = false //using RealFuels? set true to not waste charge
 - ignorePressureOnPad = true //ignore ignition failing related to Q if on pad
 
