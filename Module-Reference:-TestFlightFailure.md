@@ -29,6 +29,10 @@ Derived Modules
 - **TestFlightFailure_AvionicsGlitch** random on/off loss of control of an axis
     - maxDeadtime = 1 //max time loss of control can happen before toggling back on
     - maxWorkTime = 1 //max time working control can happen before toggling off
+- **TestFlightFailure_AvionicsInvert** inverts an axis, up means down
+- **TestFlightFailure_AvionicsPartial** loses a random % of sensitivity for an axis
+- **TestFlightFailure_AvionicsThrustJam** throttle jammed at current position
+- **TestFlightFailure_AvionicsTotal** total loss of control to all 6 axis
 
 **TestFlightFailure_IgnitionFail** When turning engines on, chance to turn off
 - restoreIgnitionCharge = false //using RealFuels? set true to not waste charge
