@@ -15,12 +15,21 @@ Derived Modules
 ---------------
 **TestFlightFailure_Explode** Generic failure for any part, goes boom
 
+**TestFlightFailure_AblatorCover** For ModuleAblator to crack / let heat through
+- minDegradation = 5.0 //minimum percent of remaining shield to crack/fail
+- maxDegradation = 10 //maximum percent of remaining shield to crack/fail
+
+**TestFlightFailure_Animation** For ModuleAnimateGeneric, will break an animation, and in many causes modules that depend on that animation to complete before performing their function
+- animationName = All //name of animation to break
+
 **TestFlightFailure_IgnitionFail** When turning engines on, chance to turn off
 - restoreIgnitionCharge = false //using RealFuels? set true to not waste charge
 - ignorePressureOnPad = true //ignore ignition failing related to Q if on pad
 
 **TestFlightFailure_ReducedMaxThrust** For engines, to reduce thrust
 - thrustReduction = 0.5 //reduces to 50%
+
+**TestFlightFailure_ShutdownEngine** For engines, shuts down the engine
 
 **TestFlightFailure_LockGimbal** For ModuleGimbal, basic zero/lock gimbal
 
@@ -31,5 +40,5 @@ Derived Modules
 - calculatePerTick = false //set to true, perSecondAmount leak is to be updated during leak, only needed if the amount is to be based off current amount, see below
 - initialAmount and perSecondAmount may be flat values such as 10, 1.5, etc, or percentage based such as 5%c 10%t etc, %t denoting tank total capacity for that resource, while %c is current existing amount
 
-**TestFlightFailure_ShutdownEngine** Shuts down the engine
+
 
