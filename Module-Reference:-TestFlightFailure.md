@@ -19,8 +19,17 @@ Derived Modules
 - restoreIgnitionCharge = false //using RealFuels? set true to not waste charge
 - ignorePressureOnPad = true //ignore ignition failing related to Q if on pad
 
-**TestFlightFailure_LockGimbal**
-**TestFlightFailure_ReducedMaxThrust**
-**TestFlightFailure_ResourceLeak**
-**TestFlightFailure_ShutdownEngine**
+**TestFlightFailure_ReducedMaxThrust** For engines, to reduce thrust
+- thrustReduction = 0.5 //reduces to 50%
+
+**TestFlightFailure_LockGimbal** For ModuleGimbal, basic zero/lock gimbal
+
+**TestFlightFailure_ResourceLeak** For tanks to leak
+- resourceToLeak = random //or pick specific resource by name to leak
+- initialAmount = 10 //amount to leak immediately upon failure
+- perSecondAmount = 0.1 // amount leaked per second until fixed
+- calculatePerTick = false //set to true, perSecondAmount leak is to be updated during leak, only needed if the amount is to be based off current amount, see below
+- initialAmount and perSecondAmount may be flat values such as 10, 1.5, etc, or percentage based such as 5%c 10%t etc, %t denoting tank total capacity for that resource, while %c is current existing amount
+
+**TestFlightFailure_ShutdownEngine** Shuts down the engine
 
