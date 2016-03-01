@@ -16,14 +16,17 @@ FlightDataRecorder is responsible for adding flight data to a part.  Typically e
 Derived Modules
 ---------------
 **FlightDataRecorder** //basic flight recorder, "always on" recording
-- flightDataMultiplier = 10.0 //this multiplies how fast data is gained over time
-- flightDataEngineerModifier = 0.25 //25% percent more data if an engineer is onboard
+* flightDataMultiplier = 10.0 //this multiplies how fast data is gained over time
+* flightDataEngineerModifier = 0.25 //25% percent more data if an engineer is onboard
+
 **FlightDataRecorder_Resources** //recorder for tanks, only recording when enough resource exist
-- emptyThreshold = 0.1 //when any resource has atleast this amount, data will record
+* emptyThreshold = 0.1 //when any resource has atleast this amount, data will record
+
 **FlightDataRecorder_Engine** //recorder for engines, records when engine is 'lit'
+
 **FlightDataRecorder_HeatShield** //for ModuleAblator, records when temp above ablation temp
 
 
 Mod Specific Modules
 --------------------
-FlightDataRecorder_FARCtrlSrf //for FARControllableSurface, records data when pitch/yaw/roll not zeroed
+**FlightDataRecorder_FARCtrlSrf** //for FARControllableSurface, records data when pitch/yaw/roll not zeroed
