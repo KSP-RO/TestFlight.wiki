@@ -13,10 +13,14 @@ TestFlightFailure is the base module for every failure in TestFlight.  The base 
 
 Derived Modules
 ---------------
-TestFlightFailure_Explode    
-TestFlightFailure_IgnitionFail    
-TestFlightFailure_LockGimbal    
-TestFlightFailure_ReducedMaxThrust    
-TestFlightFailure_ResourceLeak    
-TestFlightFailure_ShutdownEngine    
+**TestFlightFailure_Explode** Generic failure for any part, goes boom
+
+**TestFlightFailure_IgnitionFail** For engines, when turning on, chance to turn off
+* restoreIgnitionCharge = false //using RealFuels? set true to not waste charge
+* ignorePressureOnPad = true //ignore ignition failing related to Q if on pad
+
+**TestFlightFailure_LockGimbal**
+**TestFlightFailure_ReducedMaxThrust**
+**TestFlightFailure_ResourceLeak**
+**TestFlightFailure_ShutdownEngine**
 
