@@ -22,8 +22,13 @@ Derived Modules
 **TestFlightFailure_Animation** For ModuleAnimateGeneric, will break an animation, and in many causes modules that depend on that animation to complete before performing their function
 - animationName = All //name of animation to break
 
-**TestFlightFailure_AvionicsXXXXX**
-- **TestFlightFailure_AvionicsAxis**
+**TestFlightFailure_AvionicsXXXXX** For ModuleCommand, currently controlled part will have issue related to the below modules added
+- **TestFlightFailure_AvionicsAxis** loses control of random axis (pitch/yaw/roll) 
+- **TestFlightFailure_AvionicsClamp** clamps max control range of random axis
+- **TestFlightFailure_AvionicsDeadzone** a random 25% deadzone in an axis control range
+- **TestFlightFailure_AvionicsGlitch** random on/off loss of control of an axis
+    - maxDeadtime = 1 //max time loss of control can happen before toggling back on
+    - maxWorkTime = 1 //max time working control can happen before toggling off
 
 **TestFlightFailure_IgnitionFail** When turning engines on, chance to turn off
 - restoreIgnitionCharge = false //using RealFuels? set true to not waste charge
