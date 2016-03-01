@@ -22,6 +22,9 @@ Derived Modules
 **TestFlightFailure_Animation** For ModuleAnimateGeneric, will break an animation, and in many causes modules that depend on that animation to complete before performing their function
 - animationName = All //name of animation to break
 
+**TestFlightFailure_AvionicsXXXXX**
+- **TestFlightFailure_AvionicsAxis**
+
 **TestFlightFailure_IgnitionFail** When turning engines on, chance to turn off
 - restoreIgnitionCharge = false //using RealFuels? set true to not waste charge
 - ignorePressureOnPad = true //ignore ignition failing related to Q if on pad
