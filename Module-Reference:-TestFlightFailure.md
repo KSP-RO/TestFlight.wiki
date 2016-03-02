@@ -45,6 +45,14 @@ Derived Modules
 
 **TestFlightFailure_LockGimbal** For ModuleGimbal, basic zero/lock gimbal
 
+**TestFlightFailure_GimbalCenter** For ModuleGimbal, 0,0 center position is moved
+- gimbalTransformName = RANDOM //default random, or pick name
+
+**TestFlightFailure_GimbalSpeed** For ModuleGimbal, movement speed is slower
+- gimbalTransformName = RANDOM //default random, or pick name
+
+**TestFlightFailure_LightBroken** For ModuleLight, makes light break
+
 **TestFlightFailure_ResourceLeak** For tanks to leak
 - resourceToLeak = random //or pick specific resource by name to leak
 - initialAmount = 10 //amount to leak immediately upon failure
@@ -53,4 +61,6 @@ Derived Modules
 - initialAmount and perSecondAmount may be flat values such as 10, 1.5, etc, or percentage based such as 5%c 10%t etc, %t denoting tank total capacity for that resource, while %c is current existing amount
 
 
-
+Derived Modules Mod Specific
+----------------------------
+**TestFlightFailure_RemoteBroken** RemoteTech ModuleRTAntenna, breaks antenna
