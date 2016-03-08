@@ -15,9 +15,12 @@ Derived Modules
 ---------------
 **TestFlightReliability_EngineCycle**
 * ratedBurnTime how long engine is intended to last
+
 **TestFlightReliability_DynamicPressure** Dynamic pressure
 * reliabilityAtPressure curve, 1.0 is normal, higher fails more
+
 **TestFlightReliability_SkinTemperature** Part skin temperature
 * temperatureCurve 1.0 is normal, higher fails more
+
 **TestFlightReliability_InternalTemperature** Part internal temperature
 * temperatureCurve 1.0 is normal, higher fails more
