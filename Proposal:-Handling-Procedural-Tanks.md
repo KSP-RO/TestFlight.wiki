@@ -13,13 +13,14 @@ By default a procedural tank is recorded by TestFlight as a single part, regardl
 The configuration for this system would essentially indicate how much of a data unit penalty a new part should incur from certain changes.  A change in diameter might *cost* 10% per 0.1m changes for example.
 
 **Example**
-'''
+
+```
 {
     interop = length
     stepSize = 0.1
     stepPenalty = 0.1
 }
-'''
+```
 
 For example, let us assume that the player makes and flies their very first tank in a sounding rocket with a 0.3m diameter and a 1m length.  For simplicity we will ignore other physical properties in this example.
 
