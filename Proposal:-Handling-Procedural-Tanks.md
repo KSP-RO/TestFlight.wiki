@@ -31,3 +31,5 @@ Now the player makes a new rocket.  In order to get some more ∆v from the rock
 First off, the new tank would get recorded as a different part.  Any change to a procedural tank would cause it to be recorded as a new part based on its physical properties.  This tank would become Tank_0.3d_1.5l
 
 Next the current data units for the part would start at what the previous tank had, but then be modified based on the changes.  The example config above indicates that changes in length should be penalized based on increments in size of 0.1m.  For each 0.1m change, the new part's data would be penalized 10%.  This new tank is 0.5m longer, thus would suffer a 50% penalty to data resulting in a new part with 5,000du.
+
+This system should be bi-directional, so that data gained on one tank will be applied back (with the same penalties) to a similar previously flown tank if that tank is flown again.
