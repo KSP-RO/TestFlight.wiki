@@ -20,13 +20,13 @@ Derived Modules
 * `thrustModifier` - a float curve from the engine thrust (kN) to how quickly the engine wears out. 1.0 (the default) means `cycle` counts real seconds of running time.
 * `idleDecayRate` - the rate at which running time is "forgotten" when the engine is off. 1.0 means one second of cooldown cancels one second of running time. Defaults to 0 (`cycle` is based on total time of all burns).
 * `engineID` - if the part has multiple `ModuleEngines`, the `engineID` of the one this Reliability module should track
-* `ratedBurnTime` - number of seconds the engine can continuously operate. Used only for logging purposes; all in-game calculations are based on `cycle`
+* `ratedBurnTime` - number of seconds the engine can continuously operate. Used only for display purposes; all in-game calculations are based on `cycle`
 
 **TestFlightReliability_DynamicPressure** Dynamic pressure
-* `reliabilityAtPressure` - a float curve from the dynamic pressure (Pa, not kPa) to a failure rate multiplier. Meaning as for `EngineCycle/cycle`.
+* `reliabilityAtPressure` - a float curve from the dynamic pressure (Pa, not kPa) to a failure rate multiplier. Multiplier as for `EngineCycle/cycle`.
 
 **TestFlightReliability_SkinTemperature** Part skin temperature
-* `temperatureCurve` - a float curve from the temperature (K) to a failure rate multiplier. Meaning as for `EngineCycle/cycle`.
+* `temperatureCurve` - a float curve from the temperature (K) to a failure rate multiplier. Multiplier as for `EngineCycle/cycle`.
 
 **TestFlightReliability_InternalTemperature** Part internal temperature
 * `temperatureCurve` - see `SkinTemperature/temperatureCurve`.
