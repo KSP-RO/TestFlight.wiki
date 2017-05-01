@@ -17,10 +17,10 @@ Derived Modules
 ---------------
 **FlightDataRecorder** //basic flight recorder, "always on" recording
 * flightDataMultiplier = 10.0 //this multiplies how fast data is gained over time
-* flightDataEngineerModifier = 0.25 //25% percent more data if an engineer is onboard
+* flightDataEngineerModifier = 0.25 //25% percent more data per level per engineer on board
 
 **FlightDataRecorder_Resources** //recorder for tanks, only recording when enough resource exist
-* emptyThreshold = 0.1 //when any resource has atleast this amount, data will record
+* emptyThreshold = 0.1 //when any resource has at least this amount, data will record
 
 **FlightDataRecorder_Engine** //recorder for engines, records when engine is 'lit'
 
