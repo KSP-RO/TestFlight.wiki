@@ -13,6 +13,8 @@ FlightDataRecorder is responsible for adding flight data to a part.  Typically e
 
 **There can only ever be a single FlightDataRecorder module on a part**
 
+Note: a part is defined to be operational, and has a chance of failure, under the same conditions in which its FlightDataRecorder collects data. For example, a part with FlightDataRecorder_Engine can only fail when its engine is running, while a part with the basic FlightDataRecorder can fail at *any* time. Part lifetime and base failure rate should be scaled accordingly.
+
 Derived Modules
 ---------------
 **FlightDataRecorder** //basic flight recorder, "always on" recording
