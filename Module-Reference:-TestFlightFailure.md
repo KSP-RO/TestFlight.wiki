@@ -3,7 +3,13 @@ TestFlightFailure
 
 Properties
 ----------
-None on the base module
+* configuration // see [[Advanced-Configuration-Syntax]]
+* duFail = 0 // amount of data collected when the failure occurs
+* duRepair = 0 // amount of data collected when the failure is fixed
+* failureTitle = "Failure" // human-friendly title to display in the MSD for the failure. 25 character limit. May be used by third-party repair mods.
+* severity // "minor" or "major"; used to indicate the severity of the failure to the player in the MSD. May be used by third-party repair mods.
+* weight // chances of the failure occurring relative to other failure modules on the same part. Should never be anything except: 2 = Rare, 4 = Seldom, 8 = Average, 16 = Often, 32 = Common. May be used by third-party repair mods.
+* failureType // "mechanical" indicates a physical failure that requires physical repair. "software" indicates a software or electric failure that might be fixed remotely by code. Not used by TestFlight, but may be used by third-party repair mods.
 
 Description
 -----------
