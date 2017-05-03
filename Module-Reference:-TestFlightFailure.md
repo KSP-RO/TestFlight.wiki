@@ -88,7 +88,7 @@ Derived Modules
 
 **TestFlightFailure_ReactionBroken** For ModuleReactionWheel, disables controls until repaired.
 
-**TestFlightFailure_ReactionTorque** For ModuleReactionWheel, weakens and possibly inverts one or more roll axes until repaired.
+**TestFlightFailure_ReactionTorque** For ModuleReactionWheel, weakens and possibly inverts one or more rotation axes until repaired.
 
 **TestFlightFailure_ResourceLeak** For tanks to leak until repaired.
 - resourceToLeak = random //or pick specific resource by name to leak
