@@ -6,7 +6,7 @@ Properties
 * `configuration` - see [[Advanced-Configuration-Syntax]]
 * `maxData` - the amount of data needed to fully test the part. Defaults to largest key in all the part's `reliabilityCurve`s.
 * `startFlightData` - data provided "for free". Defaults to 0.
-* `techTransfer` - applies data collected from related parts to this one. Does not stack with `startFlightData`.
+* `techTransfer` - applies data collected from related parts to this one. Applied once when a part is first flown. Does not stack with `startFlightData`.
 
     This is a string consisting of one or more branches (separated by "&"), each branch consisting of one or more parts (separated by ",") and a transfer percentage. Parts can be identified either by part name, full name, or configuration name. If multiple parts are listed for each branch, the first part is considered the previous generation, with subsequent parts considered older and less relevant (see `techTransferGenerationPenalty`, below). Data from all parts on all branches are added together.
 
