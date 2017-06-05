@@ -3,7 +3,7 @@ TestFlightFailure
 
 Properties
 ----------
-* configuration // see [[Advanced-Configuration-Syntax]]
+* configuration // an alias for the configuration in the corresponding [TestFlightCore](https://github.com/KSP-RO/TestFlight/wiki/Module-Reference:-TestFlightCore)
 * duFail = 0 // amount of data collected when the failure occurs
 * duRepair = 0 // amount of data collected when the failure is fixed
 * failureTitle = "Failure" // human-friendly title to display in the MSD for the failure. 25 character limit. May be used by third-party repair mods.
