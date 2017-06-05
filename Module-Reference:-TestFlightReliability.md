@@ -3,7 +3,7 @@ TestFlightReliability
 
 Properties
 ----------
-* `configuration` - see [[Advanced-Configuration-Syntax]]
+* `configuration` - an alias for the configuration in the corresponding [TestFlightCore](https://github.com/KSP-RO/TestFlight/wiki/Module-Reference:-TestFlightCore)
 * `reliabilityCurve` - a float curve from the part's data to its base failure rate (in events per second). **Should not be given for derived Reliability modules**
 
 Description
