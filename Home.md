@@ -20,3 +20,5 @@ If I could sum it up in a picture it would be this one which tracked flights fro
 All those red marks on the left side are failed launches.  The rest are successes.  This is the gameplay TestFlight will give you.  Early launches **will** fail, but they will get better as you launch the same hardware multiple times.  
 
 [Quick Start](https://github.com/jwvanderbeck/TestFlight/wiki/Quick-Start)
+
+For a lightweight alternate see [TestLite](https://github.com/ec429/TestLite)
