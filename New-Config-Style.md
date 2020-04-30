@@ -45,6 +45,7 @@ MODULE
 MODULE
 {
     name = TestFlightCore
+    configVersion = 2
     CONFIG
     {
         title = LMDE-H
